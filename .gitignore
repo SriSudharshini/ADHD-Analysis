@@ -1,0 +1,21 @@
+# Ignore EEG datasets and processed large files
+ADHD_part1/
+ADHD_part2/
+Control_part1/
+Control_part2/
+ADHD_part1_filtered/
+ADHD_part2_filtered/
+Control_part1_filtered/
+Control_part2_filtered/
+ADHD_part1_asr_cleaned/
+ADHD_part2_asr_cleaned/
+Control_part1_asr_cleaned/
+Control_part2_asr_cleaned/
+ADHD_part1_asr_cleaned_ICA/
+ADHD_part2_asr_cleaned_ICA/
+Control_part1_asr_cleaned_ICA/
+Control_part2_asr_cleaned_ICA/
+*_segmented/
+*.fif
+*.mat
+*.npy
